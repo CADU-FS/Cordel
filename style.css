@@ -1,0 +1,80 @@
+@charset "UTF-8";
+@import url('https://fonts.googleapis.com/css2?family=Luckiest+Guy&display=swap');
+
+body {
+  margin: 0px;
+}
+
+header {
+  text-align: center;
+  background-color: #f5bd79;
+  height: 150px;
+  position: relative;
+}
+
+h1 {
+  font-family: "Luckiest Guy", cursive;
+  font-weight: normal;
+  font-style: normal;
+  font-size: 3.5em;
+  margin: 0px;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -80%);
+}
+
+header > p {
+  font-size: 1.2em;
+  margin: 0px;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, 10px);
+}
+
+main {
+  background-color: white;
+}
+
+section {
+  padding: 20px;
+}
+
+section p {
+  margin: 0;
+  font-family: cursive;
+  font-size: 1.6em;
+
+}
+
+section p + p {
+  margin-top: 1em;
+}
+
+.section-2, .section-6 {
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+}
+
+.section-2 p, .section-6 p {
+  background-color: #292929c5;
+  color: white;
+  padding: 10px;
+  width: 380px;
+}
+
+.section-2 {
+  background-image: url(images/quatrovaras-5A.jpg);
+}
+
+.section-6 {
+  background-image: url(images/quatrovaras-5E.jpg);
+}
+
+.section-4 {
+  background-color: #111111;
+  color: white;
+}
