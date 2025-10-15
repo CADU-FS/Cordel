@@ -10,6 +10,9 @@ header {
   background-color: #f5bd79;
   height: 150px;
   position: relative;
+  background-image: linear-gradient(transparent, #f5bd79), url(images/quatrovaras-5C.jpg);
+  background-size: cover;
+  background-position: center center;
 }
 
 h1 {
@@ -17,11 +20,13 @@ h1 {
   font-weight: normal;
   font-style: normal;
   font-size: 3.5em;
+  line-height: 85%;
   margin: 0px;
   position: absolute;
   top: 50%;
   left: 50%;
   transform: translate(-50%, -80%);
+  max-width: 100%;
 }
 
 header > p {
@@ -30,7 +35,7 @@ header > p {
   position: absolute;
   top: 50%;
   left: 50%;
-  transform: translate(-50%, 10px);
+  transform: translate(-50%, 20px);
 }
 
 main {
@@ -45,7 +50,6 @@ section p {
   margin: 0;
   font-family: cursive;
   font-size: 1.6em;
-
 }
 
 section p + p {
@@ -63,18 +67,31 @@ section p + p {
   background-color: #292929c5;
   color: white;
   padding: 10px;
-  width: 380px;
+  max-width: 380px;
 }
 
 .section-2 {
   background-image: url(images/quatrovaras-5A.jpg);
 }
 
+.section-4 {
+  background-color: #111111;
+  color: white;
+}
+
 .section-6 {
   background-image: url(images/quatrovaras-5E.jpg);
 }
 
-.section-4 {
-  background-color: #111111;
+footer {
+  background-color: black;
+  padding: 5px;
+}
+
+footer p {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 0.8em;
   color: white;
+  text-align: center;
+  margin: 0;
 }
