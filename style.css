@@ -8,7 +8,6 @@ body {
 header {
   text-align: center;
   background-color: #f5bd79;
-  height: 150px;
   position: relative;
   background-image: linear-gradient(transparent, #f5bd79), url(images/quatrovaras-5C.jpg);
   background-size: cover;
@@ -19,23 +18,18 @@ h1 {
   font-family: "Luckiest Guy", cursive;
   font-weight: normal;
   font-style: normal;
-  font-size: 3.5em;
+  font-size: 13vw;
+  font-variant: small-caps;
   line-height: 85%;
   margin: 0px;
-  position: absolute;
-  top: 50%;
-  left: 50%;
-  transform: translate(-50%, -80%);
+  padding-top: 50px;
   max-width: 100%;
 }
 
 header > p {
-  font-size: 1.2em;
+  font-size: 4vw;
   margin: 0px;
-  position: absolute;
-  top: 50%;
-  left: 50%;
-  transform: translate(-50%, 20px);
+  padding-bottom: 50px;
 }
 
 main {
@@ -49,7 +43,7 @@ section {
 section p {
   margin: 0;
   font-family: cursive;
-  font-size: 1.6em;
+  font-size: 4vw;
 }
 
 section p + p {
@@ -67,7 +61,7 @@ section p + p {
   background-color: #292929c5;
   color: white;
   padding: 10px;
-  max-width: 380px;
+  width: 60vw;
 }
 
 .section-2 {
